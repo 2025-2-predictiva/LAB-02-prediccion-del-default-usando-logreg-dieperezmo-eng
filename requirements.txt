@@ -1,5 +1,5 @@
-ipykernel
 pandas
+ipykernel
 pytest
 scikit-learn
 xlrd

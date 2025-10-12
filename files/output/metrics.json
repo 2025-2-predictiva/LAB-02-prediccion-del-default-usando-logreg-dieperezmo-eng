@@ -1,0 +1,4 @@
+{"type": "metrics", "dataset": "train", "precision": 0.8290829879927745, "balanced_accuracy": 0.6391959574465568, "recall": 0.9589504086523689, "f1_score": 0.8893004701524434}
+{"type": "metrics", "dataset": "test", "precision": 0.8456759443339961, "balanced_accuracy": 0.654602898974264, "recall": 0.9598082075870822, "f1_score": 0.8991346852500165}
+{"type": "cm_matrix", "dataset": "train", "true_0": {"predicted_0": 15605, "predicted_1": 668}, "true_1": {"predicted_0": 3217, "predicted_1": 1510}}
+{"type": "cm_matrix", "dataset": "test", "true_0": {"predicted_0": 6806, "predicted_1": 285}, "true_1": {"predicted_0": 1242, "predicted_1": 667}}
